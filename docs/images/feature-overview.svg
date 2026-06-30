@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-label="插件主要功能总览">
+  <defs>
+    <style>
+      .bg{fill:#f6f8fa}.card{fill:#fff;stroke:#d0d7de;stroke-width:1.4}.head{font:700 26px "Microsoft YaHei",Arial,sans-serif;fill:#1f2328}.title{font:700 18px "Microsoft YaHei",Arial,sans-serif;fill:#24292f}.text{font:14px "Microsoft YaHei",Arial,sans-serif;fill:#57606a}.icon{fill:#0969da}.line{stroke:#0969da;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.accent{fill:#d9822b}.green{fill:#1a7f37}
+    </style>
+  </defs>
+  <rect class="bg" width="960" height="430"/>
+  <text x="480" y="46" text-anchor="middle" class="head">为总平面导出准备的 6 个核心能力</text>
+
+  <g transform="translate(54 84)">
+    <rect width="260" height="130" rx="12" class="card"/>
+    <path d="M42 72a32 32 0 1 0 24-31" class="line"/>
+    <path d="M65 35 l4 26 l-25 -7" class="line"/>
+    <text x="94" y="52" class="title">旋转顶视图</text>
+    <text x="94" y="80" class="text">保持正交俯视</text>
+    <text x="94" y="102" class="text">自由调整画面方向</text>
+  </g>
+
+  <g transform="translate(350 84)">
+    <rect width="260" height="130" rx="12" class="card"/>
+    <rect x="34" y="38" width="52" height="52" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="3"/>
+    <circle cx="60" cy="64" r="13" class="icon"/>
+    <text x="104" y="52" class="title">工具栏面板</text>
+    <text x="104" y="80" class="text">一个按钮打开</text>
+    <text x="104" y="102" class="text">角度、导出集中操作</text>
+  </g>
+
+  <g transform="translate(646 84)">
+    <rect width="260" height="130" rx="12" class="card"/>
+    <path d="M35 88 L88 35" class="line"/>
+    <circle cx="35" cy="88" r="8" class="accent"/>
+    <circle cx="88" cy="35" r="8" class="accent"/>
+    <text x="108" y="52" class="title">两点取角</text>
+    <text x="108" y="80" class="text">沿道路或场地主轴</text>
+    <text x="108" y="102" class="text">点两下即可计算角度</text>
+  </g>
+
+  <g transform="translate(54 246)">
+    <rect width="260" height="130" rx="12" class="card"/>
+    <path d="M38 86 h80 M45 58 h62 M58 34 h46" class="line"/>
+    <circle cx="54" cy="86" r="5" class="green"/><circle cx="94" cy="58" r="5" class="green"/><circle cx="78" cy="34" r="5" class="green"/>
+    <text x="132" y="52" class="title">智能检测</text>
+    <text x="132" y="80" class="text">分析水平边线方向</text>
+    <text x="132" y="102" class="text">推荐主要角度</text>
+  </g>
+
+  <g transform="translate(350 246)">
+    <rect width="260" height="130" rx="12" class="card"/>
+    <rect x="36" y="34" width="64" height="72" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="3"/>
+    <path d="M50 50 h36 M50 66 h36 M50 82 h24" stroke="#9a6700" stroke-width="4" stroke-linecap="round"/>
+    <text x="122" y="52" class="title">5 个视角槽位</text>
+    <text x="122" y="80" class="text">临时保存多个相机状态</text>
+    <text x="122" y="102" class="text">方便来回切换</text>
+  </g>
+
+  <g transform="translate(646 246)">
+    <rect width="260" height="130" rx="12" class="card"/>
+    <rect x="35" y="46" width="82" height="50" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="3"/>
+    <path d="M52 70 h48 M100 70 l-14 -12 M100 70 l-14 12" stroke="#1a7f37" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <text x="136" y="52" class="title">锁定比例导出</text>
+    <text x="136" y="80" class="text">按当前建模视口比例</text>
+    <text x="136" y="102" class="text">输出高清图片</text>
+  </g>
+</svg>

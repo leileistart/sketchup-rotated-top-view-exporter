@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="插件工具面板功能说明">
+  <defs>
+    <style>
+      .bg{fill:#f6f8fa}.panel{fill:#fff;stroke:#8c959f;stroke-width:2}.bar{fill:#eaeef2}.section{fill:#f6f8fa;stroke:#d0d7de}.button{fill:#fff;stroke:#8c959f}.primary{fill:#0f6b63}.title{font:700 22px "Microsoft YaHei",Arial,sans-serif;fill:#1f2328}.label{font:700 15px "Microsoft YaHei",Arial,sans-serif;fill:#24292f}.text{font:14px "Microsoft YaHei",Arial,sans-serif;fill:#57606a}.white{font:700 14px "Microsoft YaHei",Arial,sans-serif;fill:#fff}.call{fill:#fff;stroke:#0969da;stroke-width:2}.arrow{stroke:#0969da;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0969da"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="520"/>
+  <text x="480" y="42" text-anchor="middle" class="title">工具面板一览</text>
+
+  <g transform="translate(80 78)">
+    <rect width="310" height="390" rx="10" class="panel"/>
+    <rect width="310" height="36" rx="10" class="bar"/>
+    <text x="18" y="24" class="label">顶视图旋转导出</text>
+
+    <text x="18" y="66" class="label">旋转顶视图</text>
+    <rect x="18" y="78" width="110" height="30" rx="4" class="button"/><text x="34" y="99" class="text">0</text>
+    <rect x="138" y="78" width="58" height="30" rx="4" class="primary"/><text x="156" y="99" class="white">应用</text>
+    <g transform="translate(18 122)">
+      <rect width="60" height="28" rx="4" class="button"/><text x="22" y="19" class="text">0°</text>
+      <rect x="70" width="60" height="28" rx="4" class="button"/><text x="89" y="19" class="text">15°</text>
+      <rect x="140" width="60" height="28" rx="4" class="button"/><text x="159" y="19" class="text">30°</text>
+      <rect x="210" width="60" height="28" rx="4" class="button"/><text x="229" y="19" class="text">45°</text>
+    </g>
+
+    <text x="18" y="190" class="label">取角</text>
+    <rect x="18" y="202" width="270" height="30" rx="4" class="button"/><text x="98" y="223" class="text">手绘划线确定角度</text>
+    <rect x="18" y="242" width="270" height="30" rx="4" class="button"/><text x="107" y="263" class="text">智能检测角度</text>
+
+    <text x="18" y="310" class="label">视角槽位</text>
+    <text x="18" y="338" class="text">视角 1 已保存</text>
+    <rect x="208" y="318" width="38" height="28" rx="4" class="button"/><text x="214" y="337" class="text">保存</text>
+    <rect x="252" y="318" width="38" height="28" rx="4" class="button"/><text x="258" y="337" class="text">恢复</text>
+
+    <text x="18" y="374" class="label">导出</text>
+    <rect x="18" y="388" width="130" height="30" rx="4" class="button"/><text x="45" y="409" class="text">导出当前</text>
+    <rect x="158" y="388" width="130" height="30" rx="4" class="button"/><text x="179" y="409" class="text">导出高清</text>
+  </g>
+
+  <g transform="translate(490 92)">
+    <rect width="340" height="64" rx="8" class="call"/>
+    <text x="18" y="28" class="label">旋转顶视图</text>
+    <text x="18" y="50" class="text">输入任意角度，或用常用角度按钮快速摆正画面。</text>
+  </g>
+  <path d="M490 124 C438 118 420 110 390 98" class="arrow"/>
+
+  <g transform="translate(490 188)">
+    <rect width="340" height="64" rx="8" class="call"/>
+    <text x="18" y="28" class="label">取角</text>
+    <text x="18" y="50" class="text">沿场地主轴、道路边线、建筑边界点两下即可。</text>
+  </g>
+  <path d="M490 220 C438 220 420 226 390 230" class="arrow"/>
+
+  <g transform="translate(490 284)">
+    <rect width="340" height="64" rx="8" class="call"/>
+    <text x="18" y="28" class="label">视角槽位</text>
+    <text x="18" y="50" class="text">保存多个工作视角，方便在汇报方向和编辑视角间切换。</text>
+  </g>
+  <path d="M490 316 C438 326 420 332 390 336" class="arrow"/>
+
+  <g transform="translate(490 380)">
+    <rect width="340" height="64" rx="8" class="call"/>
+    <text x="18" y="28" class="label">导出</text>
+    <text x="18" y="50" class="text">高清导出锁定当前 SketchUp 视口比例，避免拉伸变形。</text>
+  </g>
+  <path d="M490 412 C438 410 420 405 390 402" class="arrow"/>
+</svg>
