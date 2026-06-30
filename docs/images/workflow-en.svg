@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-label="Recommended workflow">
+  <defs>
+    <style>
+      .bg{fill:#f6f8fa}.step{fill:#fff;stroke:#d0d7de;stroke-width:1.5}.num{fill:#0969da}.numtext{font:700 20px Arial,sans-serif;fill:#fff}.title{font:700 17px Arial,sans-serif;fill:#24292f}.text{font:14px Arial,sans-serif;fill:#57606a}.arrow{stroke:#8c959f;stroke-width:3;fill:none;marker-end:url(#arrow)}.icon{stroke:#0969da;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8c959f"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="280"/>
+  <g transform="translate(36 58)">
+    <rect width="150" height="160" rx="12" class="step"/>
+    <circle cx="36" cy="36" r="20" class="num"/><text x="36" y="43" text-anchor="middle" class="numtext">1</text>
+    <path d="M62 94 h54 M62 114 h38 M62 74 h54" class="icon"/>
+    <text x="75" y="142" text-anchor="middle" class="title">Open Panel</text>
+    <text x="75" y="166" text-anchor="middle" class="text">Click toolbar icon</text>
+  </g>
+  <path d="M198 138 H246" class="arrow"/>
+  <g transform="translate(258 58)">
+    <rect width="150" height="160" rx="12" class="step"/>
+    <circle cx="36" cy="36" r="20" class="num"/><text x="36" y="43" text-anchor="middle" class="numtext">2</text>
+    <path d="M48 118 L112 54" class="icon"/><circle cx="48" cy="118" r="6" fill="#d9822b"/><circle cx="112" cy="54" r="6" fill="#d9822b"/>
+    <text x="75" y="142" text-anchor="middle" class="title">Pick Angle</text>
+    <text x="75" y="166" text-anchor="middle" class="text">Click two axis points</text>
+  </g>
+  <path d="M420 138 H468" class="arrow"/>
+  <g transform="translate(480 58)">
+    <rect width="150" height="160" rx="12" class="step"/>
+    <circle cx="36" cy="36" r="20" class="num"/><text x="36" y="43" text-anchor="middle" class="numtext">3</text>
+    <path d="M75 54a34 34 0 1 0 30 18" class="icon"/><path d="M100 48 l6 24 l-24 -5" class="icon"/>
+    <text x="75" y="142" text-anchor="middle" class="title">Apply Rotation</text>
+    <text x="75" y="166" text-anchor="middle" class="text">Keep true top view</text>
+  </g>
+  <path d="M642 138 H690" class="arrow"/>
+  <g transform="translate(702 58)">
+    <rect width="150" height="160" rx="12" class="step"/>
+    <circle cx="36" cy="36" r="20" class="num"/><text x="36" y="43" text-anchor="middle" class="numtext">4</text>
+    <rect x="46" y="64" width="58" height="58" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="4"/>
+    <path d="M58 94 l13 13 l24 -31" stroke="#1a7f37" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="75" y="142" text-anchor="middle" class="title">Export Image</text>
+    <text x="75" y="166" text-anchor="middle" class="text">Current or high-res</text>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="Extension panel guide">
+  <defs>
+    <style>
+      .bg{fill:#f6f8fa}.panel{fill:#fff;stroke:#8c959f;stroke-width:2}.bar{fill:#eaeef2}.button{fill:#fff;stroke:#8c959f}.primary{fill:#0f6b63}.title{font:700 22px Arial,sans-serif;fill:#1f2328}.label{font:700 15px Arial,sans-serif;fill:#24292f}.text{font:14px Arial,sans-serif;fill:#57606a}.white{font:700 14px Arial,sans-serif;fill:#fff}.call{fill:#fff;stroke:#0969da;stroke-width:2}.arrow{stroke:#0969da;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0969da"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="520"/>
+  <text x="480" y="42" text-anchor="middle" class="title">Panel Overview</text>
+
+  <g transform="translate(80 78)">
+    <rect width="310" height="390" rx="10" class="panel"/>
+    <rect width="310" height="36" rx="10" class="bar"/>
+    <text x="18" y="24" class="label">Rotated Top View Exporter</text>
+
+    <text x="18" y="66" class="label">Rotate Top View</text>
+    <rect x="18" y="78" width="110" height="30" rx="4" class="button"/><text x="34" y="99" class="text">0</text>
+    <rect x="138" y="78" width="58" height="30" rx="4" class="primary"/><text x="154" y="99" class="white">Apply</text>
+    <g transform="translate(18 122)">
+      <rect width="60" height="28" rx="4" class="button"/><text x="22" y="19" class="text">0°</text>
+      <rect x="70" width="60" height="28" rx="4" class="button"/><text x="89" y="19" class="text">15°</text>
+      <rect x="140" width="60" height="28" rx="4" class="button"/><text x="159" y="19" class="text">30°</text>
+      <rect x="210" width="60" height="28" rx="4" class="button"/><text x="229" y="19" class="text">45°</text>
+    </g>
+
+    <text x="18" y="190" class="label">Angle Tools</text>
+    <rect x="18" y="202" width="270" height="30" rx="4" class="button"/><text x="92" y="223" class="text">Pick Two Points</text>
+    <rect x="18" y="242" width="270" height="30" rx="4" class="button"/><text x="88" y="263" class="text">Smart Detection</text>
+
+    <text x="18" y="310" class="label">View Slots</text>
+    <text x="18" y="338" class="text">Slot 1 saved</text>
+    <rect x="208" y="318" width="38" height="28" rx="4" class="button"/><text x="215" y="337" class="text">Save</text>
+    <rect x="252" y="318" width="38" height="28" rx="4" class="button"/><text x="254" y="337" class="text">Load</text>
+
+    <text x="18" y="374" class="label">Export</text>
+    <rect x="18" y="388" width="130" height="30" rx="4" class="button"/><text x="43" y="409" class="text">Current View</text>
+    <rect x="158" y="388" width="130" height="30" rx="4" class="button"/><text x="180" y="409" class="text">High-Res</text>
+  </g>
+
+  <g transform="translate(490 92)">
+    <rect width="340" height="64" rx="8" class="call"/>
+    <text x="18" y="28" class="label">Rotate Top View</text>
+    <text x="18" y="50" class="text">Type any angle or use presets to align the drawing.</text>
+  </g>
+  <path d="M490 124 C438 118 420 110 390 98" class="arrow"/>
+
+  <g transform="translate(490 188)">
+    <rect width="340" height="64" rx="8" class="call"/>
+    <text x="18" y="28" class="label">Angle Tools</text>
+    <text x="18" y="50" class="text">Pick a site axis, road edge, or building edge.</text>
+  </g>
+  <path d="M490 220 C438 220 420 226 390 230" class="arrow"/>
+
+  <g transform="translate(490 284)">
+    <rect width="340" height="64" rx="8" class="call"/>
+    <text x="18" y="28" class="label">View Slots</text>
+    <text x="18" y="50" class="text">Save working and presentation camera states.</text>
+  </g>
+  <path d="M490 316 C438 326 420 332 390 336" class="arrow"/>
+
+  <g transform="translate(490 380)">
+    <rect width="340" height="64" rx="8" class="call"/>
+    <text x="18" y="28" class="label">Export</text>
+    <text x="18" y="50" class="text">High-res export keeps the current viewport aspect ratio.</text>
+  </g>
+  <path d="M490 412 C438 410 420 405 390 402" class="arrow"/>
+</svg>

@@ -7,7 +7,7 @@
 
 [Download the latest RBZ installer](https://github.com/leileistart/sketchup-rotated-top-view-exporter/releases/download/v3.1.1/TopViewExporter.rbz)
 
-![Problem and solution](docs/images/problem-solution.svg)
+![Problem and solution](docs/images/problem-solution-en.svg)
 
 ## What Problem Does It Solve?
 
@@ -38,7 +38,7 @@ If you often export plan-view images from SketchUp for presentation, analysis, o
 
 ## Key Features
 
-![Feature overview](docs/images/feature-overview.svg)
+![Feature overview](docs/images/feature-overview-en.svg)
 
 ### 1. True Orthographic Top View
 
@@ -95,7 +95,7 @@ That means:
 - Change the height, and the width updates automatically.
 - Resize SketchUp, move toolbars, dock panels, or switch displays, and the export ratio follows the current viewport.
 
-![Workflow](docs/images/workflow.svg)
+![Workflow](docs/images/workflow-en.svg)
 
 ## Installation
 
@@ -133,7 +133,7 @@ Recommended workflow:
 
 ## Panel Guide
 
-![Panel guide](docs/images/panel-guide.svg)
+![Panel guide](docs/images/panel-guide-en.svg)
 
 | Panel Area | Purpose |
 | --- | --- |
