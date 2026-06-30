@@ -1,0 +1,22 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary build artifacts
+*.zip
+*.tmp
+*.log
+
+# Local Codex/agent metadata
+.agents/
+.uploads/
+docs/superpowers/
+
+# Keep packaged installer in the repository
+!TopViewExporter.rbz
